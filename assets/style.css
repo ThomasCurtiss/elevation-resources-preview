@@ -190,3 +190,7 @@ p{margin:0 0 1.1em}
   .js-motion .reveal{opacity:1;transform:none}
   .scroll-cue{display:none}
 }
+
+/* keep long select options from widening the layout on small screens */
+.form > *, .field, .field input, .field select, .field textarea, .grid-2 > *{min-width:0}
+.field select{max-width:100%;text-overflow:ellipsis}
