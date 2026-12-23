@@ -9,5 +9,4 @@ Preview only (noindex). Live preview: https://thomascurtiss.github.io/elevation-
   - `assets/logo-mark.svg`: ER monogram
   - `assets/favicon.svg`: monogram favicon
   - `assets/logo-original-drive.*`: the untouched Drive originals
-- Address shown: 13700 16th Ave, Lemoore, CA 93245 (from the company W-9, Operating Agreement Exhibit A, and Wells Fargo statements).
 - Everything marked [Sample] is placeholder until TC confirms it.
